@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Desarrollador full stack formado en **Campuslands** (Bucaramanga, Colombia). Construyo aplicaciones web con React y TypeScript, backends con Java/Spring Boot y Python, y flujos de automatización con **n8n + IA** que conectan ideas, APIs y hojas de cálculo.
+Desarrollador full stack formado en **Campuslands** (Bucaramanga, Colombia). Construyo aplicaciones web con React y TypeScript, backends con Java/Spring Boot y Python, y flujos de automatización con **n8n + IA** que conectan formularios, APIs y hojas de cálculo.
 
 ```yaml
 ubicación   : Bucaramanga, Santander 🇨🇴
@@ -53,12 +53,12 @@ disponible  : true   # remoto o presencial
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
-| [**Copiloto de Seguridad Vial**](https://github.com/crisolano/copiloto-seguridad-vial) · [demo](https://copiloto-seguridad-vial.vercel.app) | Copiloto de voz con IA para la seguridad vial en Colombia (PESV). Proyecto de hackatón. | JavaScript · IA |
-| [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Preselección de candidatos: el formulario recibe la hoja de vida en PDF y un flujo de n8n la analiza con IA y calcula un puntaje de compatibilidad. | JavaScript · n8n · IA |
-| [**Gestión Operativa del Campus**](https://github.com/crisolano/Hackaton-CharlieKode) | MVP de hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
-| [**Mesa de contenido**](https://github.com/crisolano/simulador-n8n) | Frontend de un flujo n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
-| [**Portafolio**](https://github.com/crisolano/portafolio-premium) · [demo](https://portafolio-cristian.pages.dev/) | Portafolio bilingüe con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
-| [**Ricuras del Maíz**](https://github.com/crisolano/panaderia_premium) | Sitio web para una panadería con animaciones y diseño a medida. | React · TypeScript · Tailwind · GSAP |
+| [**Copiloto de Seguridad Vial**](https://github.com/crisolano/copiloto-seguridad-vial) · [demo](https://copiloto-seguridad-vial.vercel.app) | Creé un copiloto de voz con IA para la seguridad vial en Colombia (PESV) durante una hackatón. | JavaScript · IA |
+| [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Automaticé la preselección de candidatos: construí un formulario que recibe la hoja de vida en PDF y un flujo de n8n que la analiza con IA y genera un puntaje de compatibilidad. | JavaScript · n8n · IA |
+| [**Gestión Operativa del Campus**](https://github.com/crisolano/Hackaton-CharlieKode) | Colaboré en el MVP de la hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
+| [**Mesa de contenido**](https://github.com/crisolano/simulador-n8n) | Desarrollé el frontend de un flujo de n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
+| [**Portafolio**](https://github.com/crisolano/portafolio-premium) · [demo](https://portafolio-cristian.pages.dev/) | Diseñé y desarrollé mi portafolio bilingüe, con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
+| [**Ricuras del Maíz**](https://github.com/crisolano/panaderia_premium) | Creé el sitio web de una panadería con diseño a medida y animaciones. | React · TypeScript · Tailwind · GSAP |
 
 ## 📊 Actividad
 
