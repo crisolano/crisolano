@@ -2,11 +2,7 @@
 
 <img width="100%" src="./banner.svg" alt="Cristian Ferney Solano — Full Stack Developer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%F0%9F%92%BB;Automatizaci%C3%B3n+con+n8n+%2B+IA+%F0%9F%A4%96;React+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Python;Abierto+a+oportunidades+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<a href="https://portfolio-prime-psi.vercel.app"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
+<a href="https://portafolio-cristian.pages.dev/"><img src="https://img.shields.io/badge/Ver_mi_portafolio-58A6FF?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portafolio"/></a>
 <a href="mailto:criscrack48@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://wa.me/573174172429"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
@@ -61,7 +57,7 @@ disponible  : true   # remoto o presencial
 | [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Preselección de candidatos: el formulario recibe la hoja de vida en PDF y un flujo de n8n la analiza con IA y calcula un puntaje de compatibilidad. | JavaScript · n8n · IA |
 | [**Gestión Operativa del Campus**](https://github.com/crisolano/Hackaton-CharlieKode) | MVP de hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
 | [**Mesa de contenido**](https://github.com/crisolano/simulador-n8n) | Frontend de un flujo n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
-| [**Portafolio**](https://github.com/crisolano/portafolio-premium) | Portafolio bilingüe con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
+| [**Portafolio**](https://github.com/crisolano/portafolio-premium) · [demo](https://portafolio-cristian.pages.dev/) | Portafolio bilingüe con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
 | [**Ricuras del Maíz**](https://github.com/crisolano/panaderia_premium) | Sitio web para una panadería con animaciones y diseño a medida. | React · TypeScript · Tailwind · GSAP |
 
 ## 📊 Actividad
