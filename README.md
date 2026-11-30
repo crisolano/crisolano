@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=CRISTIAN%20FERNEY%20SOLANO&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20AUTOMATIZACI%C3%93N%20%26%20IA&descAlignY=58&descSize=20&descColor=a8d8ea" />
+<img width="100%" src="./banner.svg" alt="Cristian Ferney Solano — Full Stack Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%F0%9F%92%BB;Automatizaci%C3%B3n+con+n8n+%2B+IA+%F0%9F%A4%96;React+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Python;Abierto+a+oportunidades+%F0%9F%9A%80" alt="Typing SVG" />
@@ -49,7 +49,6 @@ disponible  : true   # remoto o presencial
 **Automatización, IA y herramientas**
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </p>
@@ -59,7 +58,7 @@ disponible  : true   # remoto o presencial
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | [**Copiloto de Seguridad Vial**](https://github.com/crisolano/copiloto-seguridad-vial) · [demo](https://copiloto-seguridad-vial.vercel.app) | Copiloto de voz con IA para la seguridad vial en Colombia (PESV). Proyecto de hackatón. | JavaScript · IA |
-| [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Preselección de candidatos: el formulario recibe la hoja de vida en PDF y un flujo de n8n la analiza con IA y calcula un puntaje de compatibilidad. | JavaScript · n8n · Groq / LangChain |
+| [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Preselección de candidatos: el formulario recibe la hoja de vida en PDF y un flujo de n8n la analiza con IA y calcula un puntaje de compatibilidad. | JavaScript · n8n · IA |
 | [**Gestión Operativa del Campus**](https://github.com/crisolano/Hackaton-CharlieKode) | MVP de hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
 | [**Mesa de contenido**](https://github.com/crisolano/simulador-n8n) | Frontend de un flujo n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
 | [**Portafolio**](https://github.com/crisolano/portafolio-premium) | Portafolio bilingüe con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
@@ -79,4 +78,3 @@ disponible  : true   # remoto o presencial
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
