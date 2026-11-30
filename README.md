@@ -3,6 +3,7 @@
 <img width="100%" src="./banner.svg" alt="Cristian Ferney Solano — Full Stack Developer" />
 
 <a href="https://portafolio-cristian.pages.dev/"><img src="https://img.shields.io/badge/Ver_mi_portafolio-58A6FF?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portafolio"/></a>
+<a href="https://www.linkedin.com/in/cristian-ferney-solano-chaparro-5a695a433/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:criscrack48@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://wa.me/573174172429"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
