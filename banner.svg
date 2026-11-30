@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Cristian Ferney Solano — Full Stack Developer · Automatización &amp; IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset=".55" stop-color="#0f2027"/>
+      <stop offset="1" stop-color="#132a44"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset=".35" stop-color="#a8d8ea"/>
+      <stop offset=".65" stop-color="#bc8cff"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-600 0;600 0;-600 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orbA"><stop offset="0" stop-color="#58a6ff" stop-opacity=".55"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#bc8cff" stop-opacity=".45"/><stop offset="1" stop-color="#bc8cff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#58a6ff" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace}
+      .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .float{animation:float 6s ease-in-out infinite}
+      .f2{animation-delay:-2s}.f3{animation-delay:-4s}
+      @keyframes float{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-14px);opacity:.8}}
+      .rise{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+      @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+      .cursor{animation:blink 1s step-end infinite}
+      @keyframes blink{50%{opacity:0}}
+      .scan{animation:scan 5s linear infinite}
+      @keyframes scan{from{transform:translateX(-300px)}to{transform:translateX(1500px)}}
+      .dot{animation:pulse 2s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <circle r="260" fill="url(#orbA)">
+      <animate attributeName="cx" values="180;320;180" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;140;60" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="240" fill="url(#orbB)">
+      <animate attributeName="cx" values="1050;880;1050" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="280;180;280" dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect class="scan" y="0" width="220" height="320" fill="#a8d8ea" opacity=".04" transform="skewX(-20)"/>
+
+    <g class="mono" fill="#a8d8ea" font-size="22">
+      <text class="float" x="90" y="250">&lt;/&gt;</text>
+      <text class="float f2" x="1040" y="80">{ }</text>
+      <text class="float f3" x="980" y="270">=&gt;</text>
+      <text class="float f2" x="150" y="80">@</text>
+      <text class="float" x="1110" y="190">;</text>
+    </g>
+
+    <g text-anchor="middle">
+      <g class="rise d1">
+        <rect x="440" y="58" width="320" height="30" rx="15" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".5"/>
+        <circle class="dot" cx="462" cy="73" r="5" fill="#3fb950"/>
+        <text class="sans" x="610" y="78" fill="#7ee787" font-size="14" font-weight="600" letter-spacing="1.5">OPEN TO WORK · BUCARAMANGA</text>
+      </g>
+      <text class="sans rise d2" x="600" y="160" fill="url(#name)" font-size="62" font-weight="800" letter-spacing="3">CRISTIAN FERNEY SOLANO</text>
+      <text class="sans rise d3" x="600" y="200" fill="#c9d1d9" font-size="22" font-weight="500" letter-spacing="6">FULL STACK DEVELOPER · AUTOMATIZACIÓN &amp; IA</text>
+    </g>
+
+    <clipPath id="typeclip"><rect x="412" y="228" height="40" width="0">
+      <animate attributeName="width" values="0;0;380;380;0" keyTimes="0;.1;.55;.92;1" dur="7s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text class="mono" x="417" y="254" font-size="18" fill="#58a6ff" clip-path="url(#typeclip)">❯ <tspan fill="#8b949e">construyendo con</tspan> React · Java · n8n</text>
+    <rect class="cursor" y="236" width="10" height="22" fill="#58a6ff" x="417">
+      <animate attributeName="x" values="417;417;789;789;417" keyTimes="0;.1;.55;.92;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="0" y="316" width="1200" height="4" fill="url(#name)"/>
+  </g>
+</svg>
