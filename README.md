@@ -49,6 +49,17 @@ disponible  : true   # remoto o presencial
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </p>
 
+## 🤝 Habilidades blandas
+
+| Habilidad | Dónde la apliqué |
+|---|---|
+| **Trabajo en equipo** | Colaboré con mis compañeros en Acme School y en la hackatón de Campuslands, repartiendo tareas e integrando el código de todos. |
+| **Trabajo bajo presión** | Entregué dos MVP funcionales en hackatones con tiempo limitado: el Copiloto de Seguridad Vial y el sistema de Gestión Operativa del Campus. |
+| **Resolución de problemas** | Convertí procesos manuales en flujos automáticos, como la preselección de candidatos en TalentFlow AI y el cálculo de SLA en la Mesa de contenido. |
+| **Orientación al cliente** | Traduje las necesidades de un negocio real en el sitio web de Ricuras del Maíz. |
+| **Aprendizaje autónomo** | Pasé de Python a React, TypeScript, Java y n8n en un año, aprendiendo cada herramienta sobre la marcha en mis proyectos. |
+| **Atención al detalle** | Cuidé el diseño, la tipografía y las animaciones de mi portafolio y de la panadería. |
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué hace | Stack |
