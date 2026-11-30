@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Desarrollador full stack formado en **Campuslands** (Bucaramanga, Colombia). Construyo aplicaciones web con React y TypeScript, backends con Java/Spring Boot y Python, y flujos de automatización con **n8n + IA** que conectan formularios, APIs y hojas de cálculo.
+Desarrollador full stack formado en **Campuslands** (Bucaramanga, Colombia). Construyo aplicaciones web con React y TypeScript, backends con Java/Spring Boot y Python, y flujos de automatización con **n8n + IA** que conectan ideas, APIs y hojas de cálculo.
 
 ```yaml
 ubicación   : Bucaramanga, Santander 🇨🇴
