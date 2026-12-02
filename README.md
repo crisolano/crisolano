@@ -66,9 +66,9 @@ disponible  : true   # remoto o presencial
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | [**Copiloto de Seguridad Vial**](https://github.com/crisolano/copiloto-seguridad-vial) · [demo](https://copiloto-seguridad-vial.vercel.app) | Creé un copiloto de voz con IA para la seguridad vial en Colombia (PESV) durante una hackatón. | JavaScript · IA |
-| [**TalentFlow AI**](https://github.com/crisolano/TalentFlowAI) | Automaticé la preselección de candidatos: construí un formulario que recibe la hoja de vida en PDF y un flujo de n8n que la analiza con IA y genera un puntaje de compatibilidad. | JavaScript · n8n · IA |
-| [**Gestión Operativa del Campus**](https://github.com/crisolano/Hackaton-CharlieKode) | Colaboré en el MVP de la hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
-| [**Mesa de contenido**](https://github.com/crisolano/simulador-n8n) | Desarrollé el frontend de un flujo de n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
+| [**TalentFlow AI**](https://github.com/crisolano/talentflow-ai) | Automaticé la preselección de candidatos: construí un formulario que recibe la hoja de vida en PDF y un flujo de n8n que la analiza con IA y genera un puntaje de compatibilidad. | JavaScript · n8n · IA |
+| [**Gestión Operativa del Campus**](https://github.com/crisolano/hackaton-gestion-campus) | Colaboré en el MVP de la hackatón Campuslands: reserva de salas sin solapamientos, préstamo de equipos e incidencias con triaje asistido por IA. | Python · IA |
+| [**Mesa de contenido**](https://github.com/crisolano/mesa-contenido-n8n) | Desarrollé el frontend de un flujo de n8n que recibe solicitudes de piezas, asigna responsable y calcula SLA y prioridad. | React · TypeScript · Tailwind · Zod |
 | [**Portafolio**](https://github.com/crisolano/portafolio-premium) · [demo](https://portafolio-cristian.pages.dev/) | Diseñé y desarrollé mi portafolio bilingüe, con video de fondo y animaciones ligadas al scroll. | React · TypeScript · GSAP · Lenis |
 | [**Ricuras del Maíz**](https://ricurasdelmaiz.com) · [código](https://github.com/crisolano/panaderia_premium) | Creé el sitio web de una panadería con diseño a medida y animaciones. | React · TypeScript · Tailwind · GSAP |
 
